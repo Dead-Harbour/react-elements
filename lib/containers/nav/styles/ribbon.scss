@@ -1,0 +1,10 @@
+@use "~layout" as layout;
+
+.ribbon {
+  @include layout.flex;
+  @include layout.wide;
+
+  gap: 5px;
+  padding: 5px;
+  border-bottom: 1px solid;
+}

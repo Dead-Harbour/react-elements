@@ -1,4 +1,6 @@
 import { Input, type InputProps } from '>inputs/input/Input';
+
+import './styles/date-input.scss';
 import { getClassName } from '@dead-harbour/shipshape/props';
 
 export type DateInputProps = InputProps;

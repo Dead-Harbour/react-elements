@@ -1,6 +1,5 @@
-@use '~styling' as styling;
-@use '~layout' as layout;
-@use '../../../buttons/button/styles/button.mixin' as btn;
+@use "~styling" as styling;
+@use "~layout" as layout;
 
 .file-input {
   @include layout.flex(false, true);
@@ -30,9 +29,16 @@
   .input.file {
 
     &::file-selector-button {
-      @include btn.btn;
+      @include layout.flex-center(1);
+      @include styling.rounded;
 
+      padding: 3px 6px;
+      cursor: pointer;
       display: inline;
+    }
+
+    &:disabled::file-selector-button {
+      cursor: not-allowed;
     }
   }
 }

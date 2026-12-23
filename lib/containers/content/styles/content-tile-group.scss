@@ -1,4 +1,4 @@
-@use '~layout' as layout;
+@use "~layout" as layout;
 
 .content-tile-group {
   @include layout.flex-even(true, true);

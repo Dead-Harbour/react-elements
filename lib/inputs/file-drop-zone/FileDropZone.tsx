@@ -1,6 +1,7 @@
 import './styles/file-input.scss';
 import { dragEvent } from '>helpers/events';
 import { Input, type InputProps } from '>inputs/input/Input';
+import { theme } from '@dead-harbour/scss-rigging/themes';
 import { getClassName } from '@dead-harbour/shipshape/props';
 import { useRef, useState, type ReactNode } from 'react';
 
@@ -20,6 +21,9 @@ export function FileDropZone({ className, dropZoneText = 'Drop Files Here', mult
     const fileLimitMin = multiselect?.min ?? 1;
 
     const [files, setFiles] = useState(() => new Map<string, File>());
+
+    const wrapperTheme = theme().withBackground('body');
+    const dropZoneTheme = theme().withBackground('main');
 
     const dropZoneRef = useRef(null as null | HTMLDivElement);
 
@@ -59,9 +63,9 @@ export function FileDropZone({ className, dropZoneText = 'Drop Files Here', mult
 
     return (
         <div className={getClassName('file-input', className)}>
-            <div className='file-drop-zone-wrapper f-body'>
+            <div className={getClassName('file-drop-zone-wrapper', wrapperTheme.toClassName())}>
                 <div // NOSONAR - Allow interactive props on non-interactive element for drag and drop functionality
-                    className='file-drop-zone f-main'
+                    className={getClassName('file-drop-zone', dropZoneTheme.toClassName())}
                     onDragEnter={() => {
                         if (!dropZoneRef.current) return;
 

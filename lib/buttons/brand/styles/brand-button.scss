@@ -1,6 +1,6 @@
-@use '~styling' as styling;
-@use '~layout' as layout;
-@use 'brands.mixin' as *;
+@use "~styling" as styling;
+@use "~layout" as layout;
+@use "brands.mixin" as *;
 
 .brand-btn {
   @include layout.flex-center(true);

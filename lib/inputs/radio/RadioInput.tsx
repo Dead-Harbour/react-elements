@@ -1,4 +1,6 @@
 import { Glyph } from '>buttons/glyph/Glyph';
+
+import './styles/radio-input.scss';
 import type { InputProps } from '>inputs/input/Input';
 import type { ThemeProps } from '@dead-harbour/scss-rigging/themes';
 import { getClassName } from '@dead-harbour/shipshape/props';

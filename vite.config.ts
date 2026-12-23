@@ -20,7 +20,7 @@ const config = ({ mode }: UserConfig) => {
             copyPublicDir: false,
             emptyOutDir: false,
             lib: {
-                entry: ['buttons', 'containers', 'decorations', 'helpers', 'inputs', 'providers', 'selectors', 'types'].map((exp) => resolve(`./lib/${exp}.ts`)),
+                entry: ['buttons', 'containers', 'decorations', 'helpers', 'inputs', 'selectors', 'types'].map((exp) => resolve(`./lib/${exp}.ts`)),
                 formats: ['es'],
                 name: 'react-elements'
             },

@@ -1,5 +1,14 @@
-@use '../../../buttons/button/styles/button.mixin' as btn;
+@use "~styling" as styling;
+@use "~layout" as layout;
 
-input[type='file']::file-selector-button {
-  @include btn.btn;
+input[type="file"]::file-selector-button {
+  @include layout.flex-center(1);
+  @include styling.rounded;
+
+  padding: 3px 6px;
+  cursor: pointer;
+}
+
+input[type="file"]:disabled::file-selector-button {
+  cursor: not-allowed;
 }

@@ -1,0 +1,9 @@
+@use "~layout" as layout;
+
+.loading {
+  @include layout.flex(true, true);
+
+  min-height: 100px;
+  gap: 10px;
+  font-style: italic;
+}

@@ -1,4 +1,4 @@
-@use '~layout' as layout;
+@use "~layout" as layout;
 
 .page-body {
   @include layout.flex(false, true);

@@ -1,0 +1,7 @@
+@use "~layout" as layout;
+
+.social-link-anchor {
+  @include layout.flex;
+
+  text-decoration: none;
+}

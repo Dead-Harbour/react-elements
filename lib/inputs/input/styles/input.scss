@@ -1,4 +1,4 @@
-@use '~styling' as styling;
+@use "~styling" as styling;
 
 .input {
   @include styling.rounded;

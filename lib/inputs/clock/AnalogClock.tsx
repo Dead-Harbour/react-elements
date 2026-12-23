@@ -1,4 +1,6 @@
 import { Glyph } from '>buttons/glyph/Glyph';
+
+import './styles/analog-clock.scss';
 import type { HtmlElementProps } from '>types/html';
 import { useEffect, useState } from 'react';
 

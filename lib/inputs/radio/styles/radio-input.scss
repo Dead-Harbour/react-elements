@@ -1,0 +1,7 @@
+@use "~layout" as layout;
+
+.radio {
+  @include layout.flex(true);
+
+  gap: 8px;
+}

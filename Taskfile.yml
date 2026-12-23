@@ -25,7 +25,7 @@ tasks:
           echo "Pushed tag {{.TAG}} to remote repository"
         fi
 
-  up-deps:
+  deps:main:
     desc: Upgrade all dependencies to their latest versions
     cmds:
       - |
@@ -41,11 +41,15 @@ tasks:
         else
           while IFS= read -r dep; do
             echo "Upgrading $dep..."
-            yarn up "$dep"
+            if [[ $dep == @dead-harbour/* ]]; then
+              yarn up "$dep" --no-time-gate
+            else
+              yarn up "$dep"
+            fi
           done <<< "$DEPS"
         fi
 
-  up-devdeps:
+  deps:dev:
     desc: Upgrade all dev dependencies to their latest versions
     cmds:
       - |
@@ -61,6 +65,16 @@ tasks:
         else
           while IFS= read -r dep; do
             echo "Upgrading $dep..."
-            yarn up "$dep"
+            if [[ $dep == @dead-harbour/* ]]; then
+              yarn up "$dep" --no-time-gate
+            else
+              yarn up "$dep"
+            fi
           done <<< "$DEPS"
         fi
+
+  deps:
+    cmds:
+      - rm yarn.lock || true
+      - task: deps:main
+      - task: deps:dev

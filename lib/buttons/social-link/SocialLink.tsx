@@ -1,4 +1,6 @@
 import { BrandButton, type BrandButtonProps } from '>buttons/brand/BrandButton';
+
+import './styles/social-link.scss';
 import type { HtmlElementProps } from '>types/html';
 
 export interface SocialLinkProps extends BrandButtonProps {

@@ -1,3 +1,4 @@
+import './styles/nav-button.scss';
 import { Button, type ButtonProps } from '>buttons/button/Button';
 import { getClassName } from '@dead-harbour/shipshape/props';
 

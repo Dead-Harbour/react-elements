@@ -1,0 +1,9 @@
+@use "~layout" as layout;
+@use "~styling" as styling;
+
+.card {
+  @include layout.flex(false, true);
+  @include styling.rounded(8px);
+
+  padding: 16px;
+}

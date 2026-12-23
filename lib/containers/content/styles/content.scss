@@ -1,4 +1,4 @@
-@use '~layout' as layout;
+@use "~layout" as layout;
 
 .content {
   @include layout.flex(true);

@@ -1,5 +1,5 @@
-@use '~styling' as styling;
-@use '../../button/styles/button.mixin' as btn;
+@use "~styling" as styling;
+@use "../../button/styles/button.mixin" as btn;
 
 .glyph {
   @include btn.btn;

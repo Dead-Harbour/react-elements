@@ -1,0 +1,9 @@
+@use "~layout" as layout;
+
+.page-main {
+  @include layout.flex(false, true);
+  @include layout.tall;
+  @include layout.wide;
+
+  overflow: auto;
+}

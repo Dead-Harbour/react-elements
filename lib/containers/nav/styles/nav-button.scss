@@ -1,0 +1,9 @@
+@use "~layout" as layout;
+
+.nav-btn {
+  @include layout.flex(true);
+
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}

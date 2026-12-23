@@ -1,5 +1,5 @@
-@use '~layout' as layout;
-@use '~styling' as styling;
+@use "~layout" as layout;
+@use "~styling" as styling;
 
 .content-divider {
   @include layout.flex(true);

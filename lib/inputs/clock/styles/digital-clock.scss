@@ -1,0 +1,9 @@
+@use "~layout" as layout;
+
+.digital-clock {
+  @include layout.flex(true);
+
+  gap: 10px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+}

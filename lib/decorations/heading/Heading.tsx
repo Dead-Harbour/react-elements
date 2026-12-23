@@ -1,3 +1,4 @@
+import './styles/heading.scss';
 /* eslint-disable no-magic-numbers */
 import type { HtmlElementProps } from '>types/html';
 import type { ThemeProps } from '@dead-harbour/scss-rigging/themes';

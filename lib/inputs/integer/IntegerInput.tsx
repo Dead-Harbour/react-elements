@@ -1,4 +1,6 @@
 import { Input, type InputProps } from '>inputs/input/Input';
+
+import './styles/integer-input.scss';
 import type { ThemeProps } from '@dead-harbour/scss-rigging/themes';
 import { getClassName } from '@dead-harbour/shipshape/props';
 

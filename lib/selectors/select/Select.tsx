@@ -3,6 +3,7 @@ import type { ThemeProps } from '@dead-harbour/scss-rigging/themes';
 import { getClassName } from '@dead-harbour/shipshape/props';
 import { uniqueKey } from '@dead-harbour/shipshape/strings';
 
+import './styles/select.scss';
 import type { OptionType, SelectOption } from '../select-option';
 
 export interface SelectProps<T extends OptionType> extends HtmlElementProps<'select'>, ThemeProps {

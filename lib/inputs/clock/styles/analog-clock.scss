@@ -1,0 +1,11 @@
+@use "~layout" as layout;
+
+.analog-clock {
+  @include layout.flex(true, true);
+
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border: 2px solid;
+  border-radius: 50%;
+}

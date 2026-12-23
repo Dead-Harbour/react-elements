@@ -1,4 +1,4 @@
-@use '~layout' as layout;
+@use "~layout" as layout;
 
 .content-list-item {
   @include layout.flex-center(true);

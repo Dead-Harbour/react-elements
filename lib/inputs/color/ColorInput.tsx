@@ -1,4 +1,6 @@
 import { Input, type InputProps } from '>inputs/input/Input';
+
+import './styles/color-input.scss';
 import { getClassName } from '@dead-harbour/shipshape/props';
 
 export type ColorInputProps = InputProps;

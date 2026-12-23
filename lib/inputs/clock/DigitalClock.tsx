@@ -1,4 +1,6 @@
 import { Input } from '>inputs/input/Input';
+
+import './styles/digital-clock.scss';
 import type { HtmlElementProps } from '>types/html';
 import { useState } from 'react';
 
