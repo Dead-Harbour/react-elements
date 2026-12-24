@@ -27,6 +27,7 @@ tasks:
 
   deps:main:
     desc: Upgrade all dependencies to their latest versions
+    silent: true
     cmds:
       - |
         if ! command -v jq >/dev/null 2>&1; then
@@ -41,16 +42,13 @@ tasks:
         else
           while IFS= read -r dep; do
             echo "Upgrading $dep..."
-            if [[ $dep == @dead-harbour/* ]]; then
-              yarn up "$dep" --no-time-gate
-            else
-              yarn up "$dep"
-            fi
+            yarn up "$dep"
           done <<< "$DEPS"
         fi
 
   deps:dev:
     desc: Upgrade all dev dependencies to their latest versions
+    silent: true
     cmds:
       - |
         if ! command -v jq >/dev/null 2>&1; then
@@ -65,16 +63,13 @@ tasks:
         else
           while IFS= read -r dep; do
             echo "Upgrading $dep..."
-            if [[ $dep == @dead-harbour/* ]]; then
-              yarn up "$dep" --no-time-gate
-            else
-              yarn up "$dep"
-            fi
+            yarn up "$dep"
           done <<< "$DEPS"
         fi
 
   deps:
     cmds:
+      - yarn set version stable
       - rm yarn.lock || true
       - task: deps:main
       - task: deps:dev
